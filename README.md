@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # OutlyrData
 
 A full-stack dashboard for collecting human feedback and turning it into AI training data.
@@ -29,3 +30,6 @@ npm.cmd run client
 ```
 
 Submitted task judgments are saved in `server/db.json`.
+=======
+# Ai-data
+>>>>>>> e70b85d87e15de1271544904a72a3f494718d852
