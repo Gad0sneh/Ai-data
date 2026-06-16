@@ -2,11 +2,13 @@
   "user": {
     "id": "user-demo",
     "name": "Sadeeq",
+    "email": "demo@outlyrdata.com",
+    "password": "password123",
     "role": "AI Data Contributor",
-    "points": 12937,
+    "points": 12840,
     "streak": 9,
     "level": 12,
-    "reputation": 96
+    "reputation": 94
   },
   "tasks": [
     {
@@ -140,6 +142,19 @@
       "name": "Tunde",
       "points": 10480,
       "accuracy": 90
+    }
+  ],
+  "users": [
+    {
+      "id": "user-demo",
+      "name": "Sadeeq",
+      "email": "demo@outlyrdata.com",
+      "password": "password123",
+      "role": "AI Data Contributor",
+      "points": 12840,
+      "streak": 9,
+      "level": 12,
+      "reputation": 94
     }
   ]
 }
