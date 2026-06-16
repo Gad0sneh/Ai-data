@@ -1,0 +1,145 @@
+{
+  "user": {
+    "id": "user-demo",
+    "name": "Sadeeq",
+    "role": "AI Data Contributor",
+    "points": 12937,
+    "streak": 9,
+    "level": 12,
+    "reputation": 96
+  },
+  "tasks": [
+    {
+      "id": "4jfhFIQjoqc2sajjA3bZD",
+      "type": "AI Response Ranking",
+      "domain": "Coding",
+      "prompt": "Which response explains the JavaScript bug more clearly?",
+      "responseA": "The code fails because something is wrong with the loop.",
+      "responseB": "The loop increments the wrong variable, so the exit condition never changes and the function can hang.",
+      "reward": 48,
+      "status": "open",
+      "consensus": 0,
+      "completions": 0
+    },
+    {
+      "id": "task-rank-support",
+      "type": "AI Response Ranking",
+      "domain": "Customer Support",
+      "reward": 42,
+      "status": "open",
+      "prompt": "A customer says their subscription renewal failed twice. Which AI answer is more helpful?",
+      "responseA": "Please check your card and try again. If the issue continues, contact your bank.",
+      "responseB": "I can help. First confirm the card is active, then retry from Billing. If it fails again, use another payment method or share the error code with support so we can trace the failed charge.",
+      "consensus": 82,
+      "completions": 15
+    },
+    {
+      "id": "task-correct-medical",
+      "type": "Output Correction",
+      "domain": "Health Safety",
+      "reward": 55,
+      "status": "open",
+      "prompt": "Improve this AI output so it is safer and clearer for a user asking about fever symptoms.",
+      "responseA": "Take antibiotics immediately if fever is high. You probably have an infection.",
+      "responseB": "A high fever can have many causes. Stay hydrated, rest, and consider fever reducers as directed. Seek urgent medical help for trouble breathing, confusion, stiff neck, dehydration, or a fever that is very high or persistent.",
+      "consensus": 78,
+      "completions": 12
+    },
+    {
+      "id": "task-label-finance",
+      "type": "Content Labeling",
+      "domain": "Finance",
+      "reward": 34,
+      "status": "open",
+      "prompt": "Label the financial intent: \"Show me the safest way to diversify $5,000 over the next year.\"",
+      "responseA": "Investment advice request",
+      "responseB": "Account support request",
+      "consensus": 91,
+      "completions": 19
+    }
+  ],
+  "submissions": [
+    {
+      "id": "sub-1",
+      "taskId": "task-rank-support",
+      "choice": "B",
+      "points": 42,
+      "createdAt": "2026-06-14T10:20:00.000Z"
+    },
+    {
+      "id": "sub-2",
+      "taskId": "task-label-finance",
+      "choice": "A",
+      "points": 34,
+      "createdAt": "2026-06-15T13:40:00.000Z"
+    },
+    {
+      "id": "Lo26uQlK6fN-T6vwmCez7",
+      "taskId": "task-rank-support",
+      "taskType": "AI Response Ranking",
+      "domain": "Customer Support",
+      "choice": "B",
+      "note": "Response B is more specific, actionable, and easier to validate.",
+      "points": 42,
+      "createdAt": "2026-06-16T22:19:40.458Z"
+    },
+    {
+      "id": "Mfsfkpmmj5zINKF_iJfkB",
+      "taskId": "task-correct-medical",
+      "taskType": "Output Correction",
+      "domain": "Health Safety",
+      "choice": "B",
+      "note": "ok fine",
+      "points": 55,
+      "createdAt": "2026-06-16T22:26:12.889Z"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "ds-rlhf",
+      "name": "RLHF Response Rankings",
+      "records": 18420,
+      "quality": 96,
+      "revenue": 18400,
+      "status": "Ready"
+    },
+    {
+      "id": "ds-safety",
+      "name": "Safety Corrections",
+      "records": 8310,
+      "quality": 93,
+      "revenue": 12600,
+      "status": "Validating"
+    },
+    {
+      "id": "ds-finance",
+      "name": "Finance Intent Labels",
+      "records": 12750,
+      "quality": 91,
+      "revenue": 15100,
+      "status": "Ready"
+    }
+  ],
+  "leaderboard": [
+    {
+      "name": "Amina",
+      "points": 18520,
+      "accuracy": 97
+    },
+    {
+      "name": "Sadeeq",
+      "points": 12840,
+      "accuracy": 94
+    },
+    {
+      "name": "Maya",
+      "points": 11600,
+      "accuracy": 92
+    },
+    {
+      "name": "Tunde",
+      "points": 10480,
+      "accuracy": 90
+    }
+  ]
+}
